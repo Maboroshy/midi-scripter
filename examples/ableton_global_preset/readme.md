@@ -1,6 +1,6 @@
 # Global device presets for Ableton Live with OSC
 
-![](/examples/ableton_global_preset/screenshot.png)
+![](https://github.com/Maboroshy/midi-scripter/blob/master/examples/ableton_global_preset/screenshot.PNG?raw=true)
 
 This script uses AbletonOSC to save, store and recall the parameters of 
 Ableton Live devices which name starts with `>` as named presets.
