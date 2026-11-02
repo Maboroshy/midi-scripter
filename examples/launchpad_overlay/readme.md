@@ -2,7 +2,7 @@
 
 ![](/examples/launchpad_overlay/launchpad_overlay.png)
 
-This script changes MIDI channel of Novation Launchpad X of individual pads in DAW mode,
+This script changes MIDI channel for selected Novation Launchpad X pads in DAW mode,
 so you can map them to anything in Ableton Live. Pads lighting and other pads still work in DAW mode.
 Mappable pads are selected by a GUI widget. Settings are saved to json file near the script.
 
